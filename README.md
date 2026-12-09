@@ -13,5 +13,5 @@ Diploma in Information Technology (Digital Technology) student taking **DFP40443
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/risyaazm
-- Email: 12dit25f1096pkt.mypolycc.edu.my
+- Email: 12dit25f1096@student.pkt.edu.my
 - Website: https://risyaazm.github.io
