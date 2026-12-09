@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Nur Batrisyia binti Mohamed Nazim👋
 Diploma in Information Technology (Digital Technology) student taking **DFP40443 — Full Stack Web Development** (Session 2 2026/2027) at **Politeknik Kuala Terengganu**, taught by **[En. Fareez](https://github.com/fare4z)**.
 
 ## 🛠️ Tech Stack & Tools
@@ -13,5 +13,5 @@ Diploma in Information Technology (Digital Technology) student taking **DFP40443
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/risyaazm
-- Email: 12dit25f1096@student.pkt.edu.my
+- Email: 12dit25f1096@pkt.mypolycc.edu.my
 - Website: https://risyaazm.github.io
